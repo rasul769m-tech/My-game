@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My-game — O'zbekcha o'yinlar sayti</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      margin: 0;
+      padding: 24px;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    p { color: #94a3b8; margin: 0 0 24px; }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .title { font-weight: 600; font-size: 17px; }
+    .sub { color: #94a3b8; font-size: 13px; margin-top: 4px; }
+    a.btn {
+      background: #22c55e;
+      color: #052e16;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 10px 14px;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>My-game</h1>
+    <p>O'zbekcha o'yinlar katalogi</p>
+
+    <div class="card">
+      <div>
+        <div class="title">ApkHub</div>
+        <div class="sub">Android APK • ApkHub_1.apk</div>
+      </div>
+      <a class="btn" href="ApkHub_1.apk" download>Yuklab olish</a>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="title">Qoy surfers</div>
+        <div class="sub">Android APK • Qoy surfers_1.apk</div>
+      </div>
+      <a class="btn" href="Qoy surfers_1.apk" download>Yuklab olish</a>
+    </div>
+  </div>
+</body>
+</html>
